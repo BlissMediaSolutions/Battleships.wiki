@@ -1,4 +1,7 @@
 ## Team Members:
-Danielle Walker (1060325)
-Ben Ashby (1779486)
-Stephen Boyd (9451366)
+* Danielle Walker (1060325)
+* Ben Ashby (1779486)
+* Stephen Boyd (9451366)
+
+## Game Title:
+Battleships - A turn based Strategy Game
