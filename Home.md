@@ -1,4 +1,3 @@
-
-![](images/gamestate.jpg)
+Welcome to the Battleships 
 
 
