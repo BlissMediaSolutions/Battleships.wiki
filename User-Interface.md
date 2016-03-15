@@ -1,8 +1,14 @@
 # Main Menu
 
-The main menu will consist of various options, accessible from the keyboard. These include "Start", "Options", "High scores", "Help" and "Quit". The game screen will show a single player's grid at a time, allowing them to first setup their fleet, then to target their opponents' fleet.
+The Main Menu will allow the user to select several options, accessible from the keyboard using the arrow keys. These include "Start", "High scores", "Help" and "Quit". 
 
-# Options 
+# High Score
+The high score menu consists of a back button and a list of the top ten players.
 
+# Gameplay Screen
+The gameplay screen will consists of three screens. The first screen shows a single grid for the first player, allowing the first to setup their fleet, the second screen shows a replica of the first screen allowing the second player to setup their fleet. 
 
-# Gameplay
+The final screen will show the game alongside player scores and ships destroyed and ships remaining. 
+
+# Help
+The help screen will consist of a single back button and instructions on how to play the game. 
