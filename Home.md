@@ -1,2 +1,4 @@
-![](/Images/battleship.gif)Welcome to the Battleships wiki!
+![](Images/battleship.gif)
+
+Welcome to the Battleships wiki!
 
