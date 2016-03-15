@@ -10,3 +10,4 @@ Battleships uses a generic style grid overlay for the gameplay, with a players s
 ![](http://www.ducksters.com/games/battleship.gif)
 
 ### Audio sounds:
+The game contains three generic stock sounds;  one for firing, one for a 'hit' and a sound for a 'miss'.
