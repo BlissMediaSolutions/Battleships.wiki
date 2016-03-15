@@ -1,4 +1,4 @@
-![Test](Images/gamestate.JPG)
+[[Images/gamestate.jpg]]
 
 Welcome to the Battleships wiki!
 
