@@ -1,3 +1,2 @@
-Welcome to the Battleships 
-
+Welcome to the Battleships Wiki
 
