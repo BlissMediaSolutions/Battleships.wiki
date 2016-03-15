@@ -4,4 +4,4 @@
 * Stephen Boyd (9451366)
 
 ## Game Title:
-Battleships - A turn based Strategy Game
+Battleships - The classic turn based Strategy Game
