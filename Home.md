@@ -1,2 +1,3 @@
-![](Images\Header.jpg)Welcome to the Battleships wiki!
+![](Images/Header.jpg)
+Welcome to the Battleships wiki!
 
