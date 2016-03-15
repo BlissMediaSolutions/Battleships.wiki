@@ -1,0 +1,1 @@
+Battleships is a turn based strategy game for one or two players
