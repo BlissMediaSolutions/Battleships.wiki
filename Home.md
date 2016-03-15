@@ -1,4 +1,4 @@
-![](Src/common/Images/battleship.gif)
+![Test](Images/battleship.gif)
 
 Welcome to the Battleships wiki!
 
