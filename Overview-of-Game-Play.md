@@ -1,2 +1,9 @@
-# About the Game
+### The Game:
 Battleships is a turn based strategy game for one or two players, where each player takes turns 'attacking' each other, and trying to 'sink' all of the opponents ships.
+
+### Platforms:
+Battleships is a program written in C#, available to be run on Windows or Mac OS X.
+
+### Graphics Style:
+Battleships uses a generic style grid overlay for the gameplay.
+![](http://www.ducksters.com/games/battleship.gif)
