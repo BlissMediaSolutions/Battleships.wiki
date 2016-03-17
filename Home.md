@@ -1,4 +1,4 @@
 Welcome to the Battleships Wiki
 ###
-![](images/Home_titlepic.jpg)
+![](https://github.com/BlissMediaSolutions/Battleships.wiki/images/Home_titlepic.jpg)
 
