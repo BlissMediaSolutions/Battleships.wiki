@@ -1,4 +1,4 @@
 Welcome to the Battleships Wiki
 ###
-![](images\Home_titlepic.jpg)
+![](images/Home_titlepic.jpg)
 
