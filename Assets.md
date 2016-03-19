@@ -21,3 +21,5 @@ _Graphics_
 * A section of player avatars
 
 ![](images/GameScreenFlow_Flow Diagram.png)
+
+[[/images/Overview_BattleshipGrid.gif]]
