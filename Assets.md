@@ -20,4 +20,4 @@ _Graphics_
   - Submarine
 * A section of player avatars
 
-![]("Home_titlepic.png")
+![]("images/Home_titlepic.png")
