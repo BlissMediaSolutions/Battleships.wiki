@@ -26,4 +26,4 @@ _Graphics_
 
 ![Alt text](/images/Overview_BattleshipGrid.gif)
 
-![Alt text](/images/GameScreenFlow_Flow Diagram.png "Optional title")
+![Alt text](images/GameScreenFlow_Flow Diagram.png "Optional title")
