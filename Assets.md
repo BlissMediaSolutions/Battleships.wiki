@@ -19,3 +19,5 @@ _Graphics_
   - Destroyer
   - Submarine
 * A section of player avatars
+
+![]("Home_titlepic.png")
