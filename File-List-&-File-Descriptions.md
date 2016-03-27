@@ -1,10 +1,10 @@
-### General Overview
+# General Overview
 
 All source code for this project is stored in two folders, the src folder and model folder. 
 
 **NB: Model folder is nested inside the src folder**
 
-### src Folder
+## src Folder
 
 **DeploymentController:**
 Responsible for managing the interactions between the user and the game when he game is in the deployment phase
@@ -42,7 +42,7 @@ File controls the drawing of and user interaction with the menus inside the game
 This file includes methods that allow for drawing and interacting of the users mouse when inside the game
 
 
-### Model Folder:
+## Model Folder:
 **AllHardPlayer**
 This is a TYPE of AI player. The HARD player type is the hardest of AI settings. This AI understands the directions of ships and if it hits 2 consecutive ship tiles it will keep shooting to destroy ship. If ship is not destroyed, AI will shoot in opposite direction. If ship is still not destroyed AI understands it has hit 2 ships and will shoot all surrounding tiles until battleships are sunk. Is able to randomly deploy ships and generate coordinates to shoot at target.
 
