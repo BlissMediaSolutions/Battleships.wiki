@@ -2,10 +2,8 @@
 
 Generated through Enterprise Architect 7.5 from the VB 'src' directory.
 
-EA output the following error during the source import:
-> There was an error passing E:\Battleship\src\Model\SeaGrid.vb on line 15. Unexpected symbol: To
+EA output an error whilst generating the model; This error seems to lay with EA, not with the code.
 
-Error logged under issues 'Unexpected symbol: To'
 As a result, this diagram may be an inaccurate Class representation.
 
 
